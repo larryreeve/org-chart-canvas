@@ -19,12 +19,6 @@ You can delete saved charts and exports in Finder. Local preferences may remain 
 
 ## Support and diagnostics
 
-If you [open a GitHub issue](https://github.com/larryreeve/org-chart-canvas/issues/new), your GitHub username and the information you post are public. The developer uses the information you provide to investigate and respond to your request. Please use fictional examples and avoid posting employee details, private charts, or sensitive screenshots. GitHub handles information under its [privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
-
 Apple may separately handle App Store activity and diagnostic reports according to your device settings and [Apple's privacy policy](https://www.apple.com/legal/privacy/).
-
-## Privacy questions
-
-For general questions about this policy, [contact the developer through GitHub Issues](https://github.com/larryreeve/org-chart-canvas/issues/new). Include only the question, without personal or confidential details.
 
 [Org Chart Canvas Support](support.md)
