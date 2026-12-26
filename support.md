@@ -2,10 +2,6 @@
 
 Org Chart Canvas is a free Mac app for creating and editing organization charts. It requires macOS 14 or later.
 
-**[Ask a question or report a problem](https://github.com/larryreeve/org-chart-canvas/issues/new)** · [Browse existing issues](https://github.com/larryreeve/org-chart-canvas/issues) · [Privacy policy](privacy.md)
-
-GitHub issues are public and require a GitHub account to post. Please use fictional examples. Keep employee names, internal reporting structures, file paths, and confidential documents out of your report.
-
 ## Get started
 
 Choose **Open Sample Chart** on the welcome screen to practice with sample data. You can also create a blank chart, open a .drawio file, or import a CSV from a spreadsheet.
@@ -33,7 +29,3 @@ Org Chart Canvas focuses on people and reporting relationships. Complex shapes, 
 ### How do I stop charts reopening at launch?
 
 Open **Org Chart Canvas > Settings** and turn off **Reopen charts from the last session**.
-
-## Get help
-
-If the steps above don't solve the problem, [open a support issue](https://github.com/larryreeve/org-chart-canvas/issues/new). Include the app version from **About Org Chart Canvas**, your macOS version, what you tried, what you expected, and what happened. If possible, describe how to reproduce the issue with the sample chart.
